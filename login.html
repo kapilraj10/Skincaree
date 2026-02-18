@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login - Skincare Management System</title>
+    <style>
+        body { margin: 0; font-family: 'Segoe UI', sans-serif; background: linear-gradient(to bottom, #ffebee, #ffcdd2); color: #333; }
+        header { background: linear-gradient(135deg, #ff9a9e, #ffccbc); padding: 40px; text-align: center; }
+        nav a { margin: 0 15px; padding: 12px 25px; background: white; border-radius: 30px; text-decoration: none; color: #d81b60; font-weight: bold; }
+        .container { max-width: 400px; margin: 50px auto; padding: 30px; background: white; border-radius: 20px; box-shadow: 0 10px 30px rgba(0,0,0,0.1); }
+        input { width: 100%; padding: 12px; margin: 10px 0; border: 1px solid #ddd; border-radius: 8px; }
+        button { width: 100%; padding: 15px; background: linear-gradient(135deg, #ff9a9e, #ffccbc); color: white; border: none; border-radius: 30px; font-size: 1.1em; cursor: pointer; }
+        h1 { color: #d81b60; }
+    </style>
+</head>
+<body>
+    <header>
+        <nav>
+            <a href="index.php">Home</a>
+            <a href="user_login.php">Login</a>
+            <a href="register.php">Register</a>
+        </nav>
+       
+    </header>
+    <div class="container">
+        <form>
+            <input type="email" placeholder="Email" required>
+            <input type="password" placeholder="Password" required>
+            <button type="submit">Login</button>
+        </form>
+        <p style="text-align:center; margin-top:20px;">No account? <a href="register.php">Register here</a></p>
+    </div>
+</body>
+</html>
